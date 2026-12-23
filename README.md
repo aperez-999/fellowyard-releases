@@ -1,6 +1,6 @@
 # Fellowyard for Mac
 
-Fellowyard gives you a crew of AI agents, each with one job. Hand them tasks and they work in the background, then check with you before anything is sent or changed.
+Fellowyard gives you a crew of AI agents, each with one job. Hand them tasks and they work in the background, within the permissions you give them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/fellowyard-dark.jpg">
