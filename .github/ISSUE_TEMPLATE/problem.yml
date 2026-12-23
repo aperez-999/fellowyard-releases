@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something in Fellowyard didn't work as expected.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In Settings, under App. Or say if it was on the website.
+      placeholder: 0.2.0
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 15.2
+  - type: markdown
+    attributes:
+      value: Leave out API keys, passwords and anything private from your chats.

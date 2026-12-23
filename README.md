@@ -1,19 +1,32 @@
 # Fellowyard for Mac
 
-Downloads of the Fellowyard Mac app. Get the latest version from the [download page](https://fellowyard.vercel.app/download) or from [Releases](https://github.com/aperez-999/fellowyard-releases/releases/latest).
+Fellowyard gives you a crew of AI agents, each with one job. Hand them tasks and they work in the background, then check with you before anything is sent or changed.
 
-For Macs with Apple silicon (M1 or newer) on macOS 12 or later. Sign in with the same account you use on [the website](https://fellowyard.vercel.app).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/fellowyard-dark.jpg">
+  <img alt="Fellowyard on a Mac, with Quill rewriting a note" src="images/fellowyard.jpg">
+</picture>
 
-## Opening it the first time
+**[Download the latest version](https://github.com/aperez-999/fellowyard-releases/releases/latest/download/Fellowyard.dmg)**
 
-The app isn't signed with an Apple developer account yet, so macOS asks you to allow it once.
+More on [the website](https://fellowyard.vercel.app), including [a guide](https://fellowyard.vercel.app/docs) to agents, models, tasks and groups.
+
+This repository holds the Mac app's releases. The app needs a Mac with Apple silicon (M1 or newer) and macOS 12 or later.
+
+## Install
+
+The app isn't signed with an Apple developer account yet, so macOS asks you to allow it the first time.
 
 1. Open `Fellowyard.dmg` and drag Fellowyard into Applications.
 2. Open Fellowyard from Applications. When macOS says it can't check the app, click **Done**.
 3. Open **System Settings**, then **Privacy & Security**. Under Security, click **Open Anyway** next to Fellowyard and confirm.
 
+Then create an account or sign in. It's the same account as on [the website](https://fellowyard.vercel.app).
+
 ## Updates
 
-The app tells you when a new version is out. Download it and replace the copy in Applications. Your account, agents and settings stay as they are.
+The app tells you when a new version is out. Download it and replace the copy in Applications. Your account, agents and settings stay as they are. Each release lists what changed.
 
-This repository holds releases only.
+## Report a problem
+
+[Open an issue](https://github.com/aperez-999/fellowyard-releases/issues/new/choose) with what you did, what you expected and what happened. The version is in Settings, under App. Leave out API keys, passwords and anything private from your chats.
