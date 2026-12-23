@@ -11,7 +11,7 @@ Fellowyard gives you a crew of AI agents, each with one job. Hand them tasks and
 
 More on [the website](https://fellowyard.vercel.app), including [a guide](https://fellowyard.vercel.app/docs) to agents, models, tasks and groups, and [how it works](https://fellowyard.vercel.app/docs/developers) for developers.
 
-This repository holds the Mac app's releases. The app needs a Mac with Apple silicon (M1 or newer) and macOS 12 or later.
+This repository holds the Mac app's releases. The app needs a Mac with Apple silicon, M1 or newer, and macOS 12 or later.
 
 ## Install
 
